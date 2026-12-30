@@ -66,7 +66,7 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-
 .hero .lead { color: #d8d4cb; font-size: 1.15rem; max-width: 40rem; }
 .hero .lead:first-of-type { font-style: italic; color: #e9dfc7; }
 .hero .eyebrow { color: #e3b869; }
-.hero-note { color: #b7b2a6; max-width: 40rem; margin-top: 1.25rem; }
+.hero-note { color: #c4bfb3; max-width: 40rem; margin-top: 1.25rem; }
 
 .eyebrow { margin: 0 0 .5rem; color: var(--accent); text-transform: uppercase; letter-spacing: .16em; font-size: .8rem; }
 .cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
